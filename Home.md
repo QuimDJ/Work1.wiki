@@ -146,12 +146,12 @@ Autors: Quim de Dalmases Juanet / Juanjo Díez Moya
 
 ![Red Wine](https://i.imgur.com/Iwi7vYH.png)
 
-Fitxers font en python https://github.com/jjdiezm/Practica2
+Fitxers font en python https://github.com/QuimDJ/Practica2/tree/Practica2_RedWine_Cleaning_Analisi
 
 ## Fitxers que integren la pràctica:
 
-- Prac2_quimdalmases_jdiezm.rmd es pot descarregar [aquí](https://github.com/jjdiezm/Practica2/blob/master/Prac2_quimdalmases_jdiezm.Rmd)
-- Prac2_quimdalmases_jdiezm.pdf es pot descarregar [aquí](https://github.com/jjdiezm/Practica2/blob/master/Prac2_quimdalmases_jdiezm.pdf)
+- Prac2_quimdalmases_jdiezm.rmd es pot descarregar [aquí](https://github.com/QuimDJ/Practica2/tree/Practica2_RedWine_Cleaning_Analisi/blob/master/Prac2_quimdalmases_jdiezm.Rmd)
+- Prac2_quimdalmases_jdiezm.pdf es pot descarregar [aquí](https://github.com/QuimDJ/Practica2/tree/Practica2_RedWine_Cleaning_Analisi/Prac2_quimdalmases_jdiezm.pdf)
 
 ## Fonts de dades:
 
