@@ -155,14 +155,14 @@ Fitxers font en python https://github.com/QuimDJ/Practica2/tree/Practica2_RedWin
 
 ## Fonts de dades:
 
-- wineQualityInfo.txt es pot descarregar [aquí](https://github.com/jjdiezm/Practica2/blob/master/wineQualityInfo.txt)
-- winequality-red.csv es pot descarregar [aquí](https://github.com/jjdiezm/Practica2/blob/master/winequality-red.csv)
-- winequality-white.csv es pot descarregar [aquí](https://github.com/jjdiezm/Practica2/blob/master/winequality-white.csv)
-- winequality.names es pot descarregar [aquí](https://github.com/jjdiezm/Practica2/blob/master/winequality.names)
+- wineQualityInfo.txt es pot descarregar [aquí](https://github.com/QuimDJ/Practica2/tree/Practica2_RedWine_Cleaning_Analisi/wineQualityInfo.txt)
+- winequality-red.csv es pot descarregar [aquí](https://github.com/QuimDJ/Practica2/tree/Practica2_RedWine_Cleaning_Analisi/winequality-red.csv)
+- winequality-white.csv es pot descarregar [aquí](https://github.com/QuimDJ/Practica2/tree/Practica2_RedWine_Cleaning_Analisi/winequality-white.csv)
+- winequality.names es pot descarregar [aquí](https://github.com/QuimDJ/Practica2/tree/Practica2_RedWine_Cleaning_Analisi/winequality.names)
 
 ## Dataset final:
 
-- dataset_final.csv es pot descarregar [aquí](https://github.com/jjdiezm/Practica2/blob/master/dataset_final.csv)
+- dataset_final.csv es pot descarregar [aquí](https://github.com/QuimDJ/Practica2/tree/Practica2_RedWine_Cleaning_Analisi/dataset_final.csv)
 
 
 
